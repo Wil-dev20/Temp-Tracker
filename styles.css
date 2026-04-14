@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif; /* Fuente más moderna */
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f0f0f; /* Color oscuro profundo de fondo */
+    background-image: radial-gradient(circle at 50% 50%, #1a2a6c, #b21f1f, #fdbb2d); /* Un degradado sutil de fondo opcional */
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 420px;
+    /* Efecto Cristal (Glassmorphism) */
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    
+    color: #fff;
+    border-radius: 30px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.buscador {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+input {
+    border: 0;
+    outline: 0;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 10px 20px;
+    height: 50px;
+    border-radius: 25px;
+    flex: 1;
+    margin-right: 12px;
+    font-size: 16px;
+}
+
+/* Color del placeholder para que se vea en el fondo oscuro */
+input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+button {
+    border: 0;
+    outline: 0;
+    background: #fff;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00feba;
+    transform: scale(1.1);
+}
+
+button img {
+    width: 20px;
+}
+
+.clima-icono {
+    width: 140px;
+    margin-top: 20px;
+    filter: drop-shadow(0 10px 10px rgba(0,0,0,0.2));
+}
+
+.clima-texto {
+    font-size: 14px;
+    font-weight: 300;
+    text-transform: capitalize;
+    opacity: 0.8;
+}
+
+h1 {
+    font-size: 70px;
+    font-weight: 600;
+    margin-top: -10px;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: 400;
+    margin-top: -5px;
+}
+
+.detalles {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    margin-top: 40px;
+}
+
+.col {
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.col img {
+    width: 32px;
+    margin-right: 12px;
+}
+
+.humedad, .viento {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.label {
+    font-size: 12px;
+    opacity: 0.7;
+}
